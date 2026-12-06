@@ -3294,20 +3294,7 @@ section {
   }
 }
 
-.page-content {
-  opacity: 0;
-  transform: scale(0.75) rotate(80deg);
-  transform-origin: center top;
 
-  transition:
-    opacity 700ms ease,
-    transform 900ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-body.is-loaded .page-content {
-  opacity: 1;
-  transform: scale(1) rotate(0);
-}
 
 @media (prefers-reduced-motion: reduce) {
   .js [data-animation],
@@ -3323,11 +3310,7 @@ body.is-loaded .page-content {
     animation: none;
   }
 
-  .page-content {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
+
 }
 
 /* #endregion */
